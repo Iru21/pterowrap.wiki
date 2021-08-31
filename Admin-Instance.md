@@ -6,9 +6,11 @@ Admin Instance functions and managers
 
 ---
 
-### [Node Manager](https://github.com/Iru21/pterowrap/wiki/AI---Node-Manager)
+### [Node Manager](https://github.com/Iru21/pterowrap/wiki/%5BA%5D-Node-Manager)
 
-### [Location Manager](https://github.com/Iru21/pterowrap/wiki/AI---Location-Manager)
+### [Location Manager](https://github.com/Iru21/pterowrap/wiki/%5BA%5D-Location-Manager)
+
+### [Nest Manager](https://github.com/Iru21/pterowrap/wiki/%5BA%5D-Nest-Manager)
 
 ## API functions
 
