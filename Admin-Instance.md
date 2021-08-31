@@ -14,6 +14,8 @@ Admin Instance functions and managers
 
 ### [User Manager](https://github.com/Iru21/pterowrap/wiki/%5BA%5D-User-Manager)
 
+### [Server Manager](https://github.com/Iru21/pterowrap/wiki/%5BA%5D-Server-Manager)
+
 ## API functions
 
 ---
