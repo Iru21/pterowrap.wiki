@@ -16,3 +16,10 @@ const client = new AdminInstance(url, key);
     console.log(server.name)
 })();
 ```
+
+## Page Prefix
+
+>[prefix] Page name
+
+- `A` - Admin Instance
+- `S` - Server Manager
