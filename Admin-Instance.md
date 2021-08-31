@@ -63,18 +63,18 @@ Admin Instance functions and managers
   - `maintanance_mode` (Boolean) Nullable
   - `upload_size` (Number) Nullable
 
-### delete(id)
+#### delete(id)
 
     Deletes a node
 
-### listAllocations(nodeId)
+#### listAllocations(nodeId)
 
     Lists all allocations for a specific node
 
 - `id` - Node ID
 
 
-### createAllocation(nodeId, params)
+#### createAllocation(nodeId, params)
 
     Creates an allocation for a specific node
 
@@ -84,12 +84,43 @@ Admin Instance functions and managers
   - `alias` (String) Nullable
   - `ports` (String Array)
 
-### deleteAllocation(nodeId, allocationId)
+#### deleteAllocation(nodeId, allocationId)
 
     Deletes an allocation from the node
 
 - `nodeId` - Node ID
 - `allocationId` - Allocation ID
+
+### Location Manager - (instance).locations
+
+#### list()
+
+    Lists all present locations
+
+#### get(id)
+
+    Returns found location by provided id, else returns null
+
+- `id` - Location ID
+
+#### create(shortName, longName)
+
+    Creates a location
+
+- `shortName` (String)
+- `longName` (String) - Will be automatically replaced with shortName if null
+
+#### edit(id, shortName, longName)
+
+    Edit the location by provided id
+
+- `id` - Location ID
+- `shortName` (String)
+- `longName` (String) - Will be automatically replaced with shortName if null
+
+#### delete(id)
+
+    Deletes the location
 
 ## API functions
 
